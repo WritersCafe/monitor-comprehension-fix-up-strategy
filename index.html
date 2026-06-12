@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reading Rescue Station | WritersCafe208</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero" aria-label="Reading Rescue Station with Ms. Direct">
+      <img class="scene" src="assets/ms-direct-bg.png" alt="Ms. Direct beside a blank whiteboard in a warm WritersCafe classroom" />
+
+      <div class="top-tools" aria-label="Student tools">
+        <button id="langToggle" class="tool-btn" type="button" aria-label="Switch language">Español</button>
+        <button id="readSelectedBtn" class="tool-btn" type="button" aria-label="Read selected text aloud">🔊 Read Selected</button>
+        <button id="stopAudioBtn" class="tool-btn ghost" type="button" aria-label="Stop audio">Stop</button>
+        <button id="videoBtn" class="tool-btn video" type="button" aria-label="Watch Ms. Direct video">▶ Ms. Direct Video</button>
+      </div>
+
+      <div class="board-layer">
+        <header class="board-title">
+          <p class="eyebrow" data-i18n="eyebrow">WritersCafe208 Presents</p>
+          <h1 data-i18n="appTitle">Reading Rescue Station</h1>
+          <p class="subtitle" data-i18n="subtitle">When understanding breaks down, choose a fix-up strategy.</p>
+        </header>
+
+        <button class="strategy s1" data-key="reread" data-i18n="btnReread">Re-read</button>
+        <button class="strategy s2" data-key="questions" data-i18n="btnQuestions">Ask Questions</button>
+        <button class="strategy s3" data-key="paraphrase" data-i18n="btnParaphrase">Paraphrase</button>
+        <button class="strategy s4" data-key="annotate" data-i18n="btnAnnotate">Annotate</button>
+        <button class="strategy s5" data-key="background" data-i18n="btnBackground">Connect</button>
+        <button class="strategy s6" data-key="evidence" data-i18n="btnEvidence">Find Evidence</button>
+        <button class="strategy s7" data-key="context" data-i18n="btnContext">Context Clues</button>
+        <button class="strategy s8" data-key="features" data-i18n="btnFeatures">Notice Features</button>
+
+        <div class="lightbulb" aria-hidden="true">💡</div>
+        <p class="tap-note" data-i18n="tapNote">Click a strategy.</p>
+      </div>
+    </section>
+  </main>
+
+  <aside class="panel" id="panel" aria-live="polite" aria-hidden="true">
+    <button class="close" id="closeBtn" aria-label="Close strategy">×</button>
+    <p class="coach-label" data-i18n="coachLabel">Ms. Direct says...</p>
+    <div class="panel-tools" aria-label="Popup student tools">
+      <button id="panelLangToggle" class="mini-tool-btn" type="button" aria-label="Switch language">Español</button>
+      <button id="panelReadSelectedBtn" class="mini-tool-btn" type="button" aria-label="Read selected popup text aloud">🔊 Read Selected</button>
+      <button id="panelStopAudioBtn" class="mini-tool-btn ghost" type="button" aria-label="Stop audio">Stop</button>
+    </div>
+    <h2 id="panelTitle"></h2>
+    <p id="panelMessage"></p>
+    <div class="try-box">
+      <h3 data-i18n="tryNow">Try it now</h3>
+      <p id="panelTry"></p>
+    </div>
+    <p class="selection-tip" data-i18n="selectionTip">Highlight any sentence, then click “Read Selected.”</p>
+  </aside>
+
+  <section class="video-modal" id="videoModal" aria-hidden="true" role="dialog" aria-label="Ms. Direct introduction video">
+    <div class="video-card">
+      <button class="close video-close" id="videoCloseBtn" aria-label="Close video">×</button>
+      <h2 data-i18n="videoTitle">Ms. Direct Video</h2>
+      <div class="youtube-wrap">
+        <iframe
+          id="introVideo"
+          src="https://www.youtube.com/embed/oXbZbYEkeuY?rel=0"
+          title="Ms. Direct Monitor Comprehension Video"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <div class="scrim" id="scrim"></div>
+  <script src="script.js"></script>
+</body>
+</html>
